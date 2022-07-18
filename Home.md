@@ -12,10 +12,6 @@ This is the official documentation for the usage of the Forbury API and Integrat
 
 To learn more about becoming a Forbury customer, please [contact sales](https://www.forbury.com/contact-us).
 
-## Swagger Documentation
-
-In addition to this Wiki, full Swagger API documentation can be found [here](https://api.forbury.com/docs).
-
 ## Contents
 
 * [Quick Start Guide](https://github.com/Forbury/Integrations/wiki/Quick-Start-Guide) - Get started with setup of the Integrations project and example usage.
@@ -23,6 +19,10 @@ In addition to this Wiki, full Swagger API documentation can be found [here](htt
 * [Custom Fields](https://github.com/Forbury/Integrations/wiki/Custom-Fields) - See how Custom Fields work with your Custom Sheets inside a Forbury Model for truly powerful API tooling.
 * [Exception Handling](https://github.com/Forbury/Integrations/wiki/Exception-Handling) - Details on the exception handling and error messaging within the Forbury API, including recommend handling examples.
 * [Model-API Relationship](https://github.com/Forbury/Integrations/wiki/Model-API-Relationship) - See what API DTO fields relate to what sections of the Forbury Models.
+
+## Swagger Documentation
+
+In addition to this Wiki, full Swagger API documentation can be found [here](https://api.forbury.com/docs).
 
 ## Security
 
