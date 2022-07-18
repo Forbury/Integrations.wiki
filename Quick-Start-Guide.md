@@ -1,4 +1,4 @@
-## Quick Start Guide
+## Get Started
 In order to get started, please follow these steps.
 
 **1.** Install the NuGet package using one of the following commands
