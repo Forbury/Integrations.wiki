@@ -1,10 +1,5 @@
 ![Forbury](https://portal.forbury.com/assets/img/logo_text.png)﻿
 # Forbury Integrations Wiki
- 
- [![NuGet](https://img.shields.io/nuget/v/Forbury.Integrations)](https://www.nuget.org/packages/Forbury.Integrations)
- [![Licence](https://img.shields.io/github/license/Forbury/Integrations)](LICENCE.txt)
-
-This C# client library provides an easy way for integrating with Forbury external APIs.
 
 This is the official documentation for the usage of the Forbury API and Integrations project library.
 
