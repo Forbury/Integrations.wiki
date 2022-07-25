@@ -20,9 +20,10 @@ This exception contains three core pieces of data:
 
 ## Response Codes
 
-There are 3 main response codes returned:
+There are 4 main response codes returned:
 
 - `400` - **Bad action.** Typical response type. The message returned will be a user-friendly description of the issue.
+- `401` - **Unauthorized.** Your access token has expired, or you are trying to access an API that is not supported by the ClientCredentials workflow.
 - `403` - **Forbidden action.** The access token you are using does not have the required permissions to perform this action.
 - `500` - **Unhandled exception.** Could be due to bad data that is unexpected or an internal issue. If you see this, please contact the Forbury Development Team with details (developers@forbury.com).
 
