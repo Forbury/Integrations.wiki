@@ -30,7 +30,7 @@ For a full list of the latest releases, please see the [package release page](ht
 }
 ```
 
-**3.** Add the following inside your `Startup.cs`
+**3.** Add the following inside your `Startup.cs` _(.NET 3.1 and .NET 5)_.
 
 ```C#
 public IConfiguration Configuration { get; }
@@ -40,6 +40,16 @@ public void ConfigureServices(IServiceCollection services)
     services.AddForburyApi(Configuration);
     ...
 }
+```
+
+Alternatively, if you are using the new .NET 6 design **without** a `Startup.cs`, add the following inside your `Program.cs` _(.NET 6)_.
+
+```C#
+using Forbury.Integrations.API;
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddForburyApi(builder.Configuration);
 ```
 
 You should now be ready to use the API!
