@@ -12,6 +12,11 @@ _.NET CLI_
 ```
 dotnet add PROJECT package Forbury.Integrations --version 1.1.0
 ```
+
+_PackageReference_
+```
+<PackageReference Include="Forbury.Integrations" Version="1.2.0" />
+```
 For a full list of the latest releases, please see the [package release page](https://www.nuget.org/packages/Forbury.Integrations).
 
 **2.** Add the following to your `appsettings.config` (replace `YOUR_CLIENT_ID` and `YOUR_CLIENT_SECRET`)
