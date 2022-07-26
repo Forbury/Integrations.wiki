@@ -5,12 +5,12 @@ In order to get started, please follow these steps.
 
 _Package Manager_
 ```
-Install-Package Forbury.Integrations -Version 1.1.0
+Install-Package Forbury.Integrations -Version 1.2.0
 ```
 
 _.NET CLI_
 ```
-dotnet add PROJECT package Forbury.Integrations --version 1.1.0
+dotnet add PROJECT package Forbury.Integrations --version 1.2.0
 ```
 
 _PackageReference_
