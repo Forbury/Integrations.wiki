@@ -71,7 +71,7 @@ public class ForburyExtractService
 		
         if (customFields != null)
         {
-            if (decimal.TryParse(modelDto.CustomFields["TransactionValue"], out decimal transactionValue))
+            if (modelDto.CustomFields.TryGetValue("TransactionValue", out var transactionValue))
             {
                 // Do work here
                 ...
