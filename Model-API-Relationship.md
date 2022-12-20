@@ -8,7 +8,7 @@ Currently, the Forbury Development Team can provide a model that highlights the 
 
 Please email developers@forbury.com and ask for a copy of the _Model-API Relationship model_.
 
-Since this is still currently a work in progress, this is the only way to obtain access. This page will
+Since this is still currently a work in progress, this is the only way to obtain access. This page will continue to be updated as additional information becomes available.
 
 ## Inputs (WIP)
 
