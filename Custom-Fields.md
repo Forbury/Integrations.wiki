@@ -2,7 +2,7 @@
 
 Custom Fields are a powerful addition to the Forbury Self-Serve Custom Sheets module.
 
-They give you the ability to pull through additional fields from your within your own custom sheets inside Forbury Models and have them available on the API via the `customFields` output collection.
+They give you the ability to pull through additional fields from your own custom sheets inside Forbury Models and have them available on the API via the `customFields` output collection.
 
 ## How it works
 
