@@ -11,7 +11,7 @@ Please see the [Quick Start Guide](https://github.com/Forbury/Integrations/wiki/
 Currently available webhook event types:
 
 - `ModelUpload` - this is triggered when a user uploads a model to the Forbury Portal from within Excel using the Forbury Addin.
-- `ModelExtractionsCompleted` - this is trigged when the models extraction process has finished generating PDFs and JPGs of your selected sheets and charts. _Please see the [Model Extractions](https://github.com/Forbury/Integrations/wiki/Model-Extractions) wiki page for more information on this process._
+- `ModelExtractionsCompleted` - this is triggered when the models extraction process has finished generating PDFs and JPGs of your selected sheets and charts. _Please see the [Model Extractions](https://github.com/Forbury/Integrations/wiki/Model-Extractions) wiki page for more information on this process._
 
 ## Authentication options
 
