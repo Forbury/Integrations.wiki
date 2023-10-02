@@ -34,7 +34,7 @@ Translates to customField: `modelDto.CustomFields["TransactionValue"]`
 
 There are a few additional key range names for formatting the data you are extracting.
 
-To use these this tooling, you insert the tooling key name before your own custom key.
+To use this tooling, you insert the tooling key name before your own custom key.
 
 e.g. `FC_Extract_Date_ValuationDate`
 
@@ -44,7 +44,7 @@ The below table shows the currently available key tooling names and actions:
 | --------------- | --------------------------------------------------------------------------------- |
 | `Date`          | Converts the data to a date format used by the rest of the API `yyyy-MM-dd`.      |
 | `Transpose`     | Transposes an array of values from Excel.                                         |
-| `TransposeDate` | Transposes  an array of values from Excel and coverts to date format (see above). |
+| `TransposeDate` | Transposes an array of values from Excel and converts to date format (see above). |
 
 ### Workbook Versioning
 
